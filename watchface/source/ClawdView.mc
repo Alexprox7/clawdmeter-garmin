@@ -25,14 +25,15 @@ class ClawdView extends WatchUi.WatchFace {
         WatchFace.initialize();
     }
 
-    // Animation runs only while the watch is awake (~10 s after a wrist turn).
-    function onShow() as Void { startAnim(); }
+    // Animation runs only while the watch is awake (~10 s after a wrist turn) and only when there is news:
+    // Claude working or asking for you. Idle Clawd is a still frame, so a glance costs one draw, not ~110.
+    function onShow() as Void { WatchUi.requestUpdate(); }
     function onHide() as Void { stopAnim(); }
-    function onExitSleep() as Void { _asleep = false; _tick = 0; _task++; startAnim(); }
+    function onExitSleep() as Void { _asleep = false; _task++; WatchUi.requestUpdate(); }
     function onEnterSleep() as Void { _asleep = true; stopAnim(); WatchUi.requestUpdate(); }
 
     function startAnim() as Void {
-        if (_timer == null && !_asleep) {
+        if (_timer == null && !_asleep && !Cfg.LITE) {
             _timer = new Timer.Timer();
             _timer.start(method(:onTick), 90, true); // the GIFs' own 90 ms frame time
         }
@@ -43,6 +44,7 @@ class ClawdView extends WatchUi.WatchFace {
             _timer.stop();
             _timer = null;
         }
+        _tick = 0; // still pose = first frame
     }
 
     function onTick() as Void {
@@ -120,6 +122,7 @@ class ClawdView extends WatchUi.WatchFace {
 
         // Clawd: 55x37 art-pixel stage at 5 px each
         var busy = d != null && d[4] == 1 && now - d[6] < BUSY_MAX_S;
+        if (alert || busy) { startAnim(); } else { stopAnim(); }
         if (alert) {
             drawClawd(dc, ClawdFrames.ALERT, ClawdFrames.ALERT_OFFS, ClawdFrames.ALERT_SEQ, ox, oy);
         } else if (busy && _task % 3 == 0) {

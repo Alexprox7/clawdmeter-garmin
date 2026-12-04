@@ -124,6 +124,12 @@ python tools/fetch_clawd.py      # animazioni di Clawd -> watchface/source/Clawd
 sh watchface/build.sh            # -> watchface/bin/ClawdWatch.prg
 ```
 
+**Versione lite** (Clawd sempre fermo, anche quando lavora o ti cerca: restano la cornice e la scritta arancioni):
+
+```sh
+LITE=1 sh watchface/build.sh     # stesso file, stesso quadrante: installa l'una o l'altra
+```
+
 `build.sh` trova da solo l'SDK scelto nell'SDK Manager (oppure usa `CIQ_SDK`). Ci scrive dentro il canale privato del bridge, quindi **installa prima il bridge sullo stesso PC**. Su Windows lancialo da Git Bash.
 
 Per installare:
@@ -141,9 +147,11 @@ Facoltativo: per provarlo nel simulatore, lancia `connectiq` (simulatore) e poi 
 
 | Stato | Clawd | Quando |
 |---|---|---|
-| Inattivo | saluta | Claude non sta lavorando |
-| Lavora | portatile, lente o granchio (uno diverso a ogni sguardo) | dopo un tuo prompt, finché Claude non finisce |
+| Inattivo | fermo, con la mano alzata (nessuna animazione) | Claude non sta lavorando |
+| Lavora | portatile, lente o granchio animati (uno diverso a ogni sguardo) | dopo un tuo prompt, finché Claude non finisce |
 | Ti cerca | salta, con cornice lampeggiante e "CLAUDE TI CERCA!" | richiesta di permesso o domanda |
+
+Clawd si anima solo quando c'è una novità: da fermo il quadrante si disegna una volta per sguardo invece di ~11 volte al secondo, e consuma meno batteria. Nella versione lite non si anima mai.
 
 Sotto Clawd ci sono le barre **5h** (con il tempo che manca all'azzeramento) e **7g** (con giorno e ora dell'azzeramento), più il tempo dall'ultimo aggiornamento. Con lo schermo sempre acceso il quadrante mostra solo l'ora, in grigio, spostandola un po' ogni minuto per proteggere l'AMOLED.
 
@@ -204,7 +212,7 @@ L'app Android fa lo stesso da sola al primo avvio (circa 0,9 MB, stesso commit, 
 ## Limiti
 
 - Il quadrante si aggiorna **al massimo ogni 5 minuti** (minimo Garmin per il background) e **non può vibrare**: per la vibrazione al polso usa le notifiche del telefono (l'app Clawdmeter o l'app ntfy, iscritta a `<canale>-alert`), che Garmin Connect inoltra all'orologio.
-- Le animazioni sull'orologio girano per circa 10 secondi dopo che giri il polso.
+- Le animazioni sull'orologio girano per circa 10 secondi dopo che giri il polso, e solo quando Claude lavora o ti cerca.
 - I quadranti installati via USB non hanno impostazioni da Garmin Connect: ogni modifica passa da ricompilare.
 - L'endpoint d'uso di Claude Code non è documentato: se Anthropic lo cambia, il bridge va aggiornato (come Clawdmeter).
 
