@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_description">Uso di Claude Code: sessione di 5 ore e settimana</string>
+    <string name="status_waiting">In attesa di Claude Code…</string>
+    <string name="status_idle">Claude riposa</string>
+    <string name="status_working">Claude lavora</string>
+    <string name="status_alert">Claude ti cerca!</string>
+    <string name="session">Sessione 5h</string>
+    <string name="session_resets">5h · si azzera tra %s</string>
+    <string name="week">Settimana</string>
+    <string name="week_resets">Settimana · si azzera %s</string>
+    <string name="updated_ago">aggiornato %s fa · tocca per aggiornare</string>
+    <string name="no_usage">Il PC non legge l\'uso: controlla il bridge</string>
+    <string name="no_data">Ancora nessun dato: usa Claude Code sul PC una volta</string>
+    <string name="offline">Nessuna connessione: mostro l\'ultima lettura</string>
+    <string name="repair">Associa di nuovo</string>
+
+    <string name="start">Inizia</string>
+    <string name="next">Avanti</string>
+    <string name="back">Indietro</string>
+    <string name="connect">Collega</string>
+    <string name="open_app">Apri Clawdmeter</string>
+
+    <string name="s1_title">Clawdmeter</string>
+    <string name="s1_text">L\'uso di Claude Code (sessione di 5 ore e settimana) sempre sotto gli occhi: in questa app, nella schermata home e nel blocco schermo.\n\nTi servono:\n• un PC con Claude Code installato e con l\'accesso fatto (lancia claude, poi /login)\n• Python 3 su quel PC\n• la cartella di questo progetto sul PC (da dove hai preso questa app)\n\nIl telefono non vede mai il tuo accesso a Claude: è il PC a leggere l\'uso, come nel Clawdmeter originale, e a inviare solo le percentuali su un canale privato.</string>
+    <string name="s2_title">1 · Sul PC</string>
+    <string name="s2_text">Apri un terminale nella cartella del progetto e lancia:</string>
+    <string name="s2_text2">Aggiunge dei piccoli hook a Claude Code. Da ora, ogni volta che usi Claude Code il PC legge il tuo uso (al massimo ogni 5 minuti) e lo pubblica su un canale ntfy.sh casuale che conosci solo tu.</string>
+    <string name="s3_title">2 · Associa</string>
+    <string name="s3_text">Sempre sul PC, lancia:</string>
+    <string name="s3_text2">Inquadra il QR con la fotocamera del telefono e apri il link: questa schermata si compila da sola. Niente QR? Scrivi il codice che compare sotto:</string>
+    <string name="pair_invalid">Il codice è il testo clawd-… mostrato dal comando pair (lettere, numeri, - e _).</string>
+    <string name="pair_checking">Verifico…</string>
+    <string name="pair_offline">Non riesco a raggiungere ntfy.sh: controlla la connessione e riprova.</string>
+    <string name="s4_title">3 · Fatto!</string>
+    <string name="done_text">Associato: la prima lettura è arrivata.\n\nAvvisi: quando Claude ti cerca (un permesso da approvare, una domanda…) il telefono vibra con una notifica, e il widget si aggiorna subito. Per restare collegato Android mostra una piccola notifica silenziosa e chiede di escludere l\'app dall\'ottimizzazione della batteria.\n\nWidget: tieni premuto sulla schermata home → Widget → Clawdmeter. Sui telefoni che lo permettono (es. Samsung) puoi metterlo anche nel blocco schermo.</string>
+    <string name="done_text_empty">Associato, ma il canale è ancora vuoto: usa Claude Code sul PC una volta e i dati compariranno.\n\nAvvisi: quando Claude ti cerca (un permesso da approvare, una domanda…) il telefono vibra con una notifica, e il widget si aggiorna subito. Per restare collegato Android mostra una piccola notifica silenziosa e chiede di escludere l\'app dall\'ottimizzazione della batteria.\n\nWidget: tieni premuto sulla schermata home → Widget → Clawdmeter. Sui telefoni che lo permettono (es. Samsung) puoi metterlo anche nel blocco schermo.</string>
+    <string name="enable_alerts">Attiva gli avvisi</string>
+    <string name="alerts_on">Avvisi attivi</string>
+    <string name="alerts_toggle_on">Avvisi: attivi</string>
+    <string name="alerts_toggle_off">Avvisi: spenti</string>
+    <string name="live_title">Clawdmeter è in ascolto</string>
+    <string name="live_text">Avvisi quando Claude ti cerca. Puoi nascondere questa notifica dalle impostazioni di sistema.</string>
+    <string name="ch_live">Connessione in tempo reale (silenziosa)</string>
+    <string name="ch_alert">Claude ti cerca</string>
+</resources>

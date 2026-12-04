@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:fitsSystemWindows="true">
+
+    <!-- "Claude needs you" frame -->
+    <View android:id="@+id/frame" android:layout_width="match_parent" android:layout_height="match_parent"
+        android:layout_margin="6dp" android:background="@drawable/alert_frame" android:visibility="invisible" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:orientation="vertical"
+        android:paddingHorizontal="32dp">
+
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:gravity="center" android:textColor="@color/orange" android:textSize="18sp" />
+        <ImageView android:id="@+id/clawd" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="12dp" android:adjustViewBounds="true" android:importantForAccessibility="no" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16dp">
+            <TextView android:id="@+id/session_label" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/gray" android:textSize="15sp" android:maxLines="1" />
+            <TextView android:id="@+id/session_pct" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/white" android:textSize="15sp" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/session_bar" style="@style/Meter" android:layout_width="match_parent"
+            android:layout_height="8dp" android:layout_marginTop="6dp" />
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="22dp">
+            <TextView android:id="@+id/week_label" android:layout_width="0dp" android:layout_height="wrap_content"
+                android:layout_weight="1" android:textColor="@color/gray" android:textSize="15sp" android:maxLines="1" />
+            <TextView android:id="@+id/week_pct" android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@android:color/white" android:textSize="15sp" />
+        </LinearLayout>
+        <ProgressBar android:id="@+id/week_bar" style="@style/Meter" android:layout_width="match_parent"
+            android:layout_height="8dp" android:layout_marginTop="6dp" />
+        <TextView android:id="@+id/updated" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginTop="28dp" android:gravity="center" android:textColor="@color/dim" android:textSize="13sp" />
+    </LinearLayout>
+
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal">
+        <TextView android:id="@+id/alerts_toggle" android:layout_width="wrap_content" android:layout_height="48dp"
+            android:gravity="center" android:paddingHorizontal="16dp" android:textColor="@color/dim" android:textSize="13sp" />
+        <TextView android:id="@+id/repair" android:layout_width="wrap_content" android:layout_height="48dp"
+            android:gravity="center" android:paddingHorizontal="16dp"
+            android:text="@string/repair" android:textColor="@color/dim" android:textSize="13sp" />
+    </LinearLayout>
+</FrameLayout>

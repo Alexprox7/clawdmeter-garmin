@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/black"
+    android:fitsSystemWindows="true">
+
+    <ViewFlipper
+        android:id="@+id/steps"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="28dp">
+
+        <!-- 1: what you need -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/StepTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s1_title" />
+            <TextView style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s1_text" />
+            <Button android:id="@+id/next1" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/start" />
+        </LinearLayout>
+
+        <!-- 2: the bridge on the PC -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/StepTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s2_title" />
+            <TextView style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s2_text" />
+            <TextView style="@style/Code" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="python bridge/clawd_bridge.py install" />
+            <TextView style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s2_text2" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                <Button android:id="@+id/back2" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/back" style="@android:style/Widget.DeviceDefault.Button.Borderless" />
+                <Button android:id="@+id/next2" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/next" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 3: pair -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/StepTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s3_title" />
+            <TextView style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s3_text" />
+            <TextView style="@style/Code" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="pip install qrcode\npython bridge/clawd_bridge.py pair" />
+            <TextView style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s3_text2" />
+            <EditText android:id="@+id/code" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="clawd-…" android:importantForAutofill="no" android:inputType="textNoSuggestions"
+                android:fontFamily="monospace" android:textColor="@android:color/white" android:textColorHint="@color/dim" android:singleLine="true" />
+            <TextView android:id="@+id/pair_msg" style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:textColor="@color/gray" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp">
+                <Button android:id="@+id/back3" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/back" style="@android:style/Widget.DeviceDefault.Button.Borderless" />
+                <Button android:id="@+id/connect" android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:text="@string/connect" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- 4: widget + alerts -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView style="@style/StepTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/s4_title" />
+            <TextView android:id="@+id/done_text" style="@style/Step" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <Button android:id="@+id/alerts" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/enable_alerts" />
+            <Button android:id="@+id/done" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="@string/open_app" style="@android:style/Widget.DeviceDefault.Button.Borderless" />
+        </LinearLayout>
+    </ViewFlipper>
+</ScrollView>

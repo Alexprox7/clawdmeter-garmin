@@ -1,0 +1,15 @@
+# Clawd animations: Anthropic's art, downloaded by tools/fetch_clawd.py, never committed
+assets/clawd/
+watchface/source/ClawdFrames.mc
+# per-PC private channel, written by build.sh
+watchface/source/Topic.mc
+bin/
+__pycache__/
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+*.apk

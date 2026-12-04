@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Clawdmeter</string>
+    <string name="widget_description">Claude Code usage: 5-hour session and week</string>
+    <string name="status_waiting">Waiting for Claude Code…</string>
+    <string name="status_idle">Claude is resting</string>
+    <string name="status_working">Claude is working</string>
+    <string name="status_alert">Claude needs you!</string>
+    <string name="session">5h session</string>
+    <string name="session_resets">5h · resets in %s</string>
+    <string name="week">Week</string>
+    <string name="week_resets">Week · resets %s</string>
+    <string name="updated_ago">updated %s ago · tap to refresh</string>
+    <string name="no_usage">The PC cannot read the usage: check the bridge</string>
+    <string name="no_data">No data yet: use Claude Code on the PC once</string>
+    <string name="offline">No connection: showing the last reading</string>
+    <string name="repair">Pair again</string>
+
+    <string name="start">Start</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="connect">Connect</string>
+    <string name="open_app">Open Clawdmeter</string>
+
+    <string name="s1_title">Clawdmeter</string>
+    <string name="s1_text">Your Claude Code usage (5-hour session and week) always in sight: in this app, on the home screen and on the lock screen.\n\nYou need:\n• a PC with Claude Code installed and signed in (run claude, then /login)\n• Python 3 on that PC\n• this project\'s folder on the PC (where you got this app)\n\nThe phone never sees your Claude login: the PC reads the usage, like the original Clawdmeter, and sends only the percentages to a private channel.</string>
+    <string name="s2_title">1 · On the PC</string>
+    <string name="s2_text">Open a terminal in the project folder and run:</string>
+    <string name="s2_text2">This adds small hooks to Claude Code. From now on, every time you use Claude Code the PC reads your usage (at most every 5 minutes) and publishes it on a random ntfy.sh channel that only you know.</string>
+    <string name="s3_title">2 · Pair</string>
+    <string name="s3_text">Still on the PC, run:</string>
+    <string name="s3_text2">Point the phone\'s camera at the QR code and open the link: this screen fills in by itself. No QR? Type the code shown under it:</string>
+    <string name="pair_invalid">The code is the clawd-… text shown by the pair command (letters, numbers, - and _).</string>
+    <string name="pair_checking">Checking…</string>
+    <string name="pair_offline">Cannot reach ntfy.sh: check the connection and try again.</string>
+    <string name="s4_title">3 · Done!</string>
+    <string name="done_text">Paired: the first reading has arrived.\n\nAlerts: when Claude needs you (a permission to approve, a question…) the phone vibrates with a notification, and the widget updates at once. To stay connected Android shows a small silent notification and asks to let the app ignore battery optimisation.\n\nWidget: long-press the home screen → Widgets → Clawdmeter. On phones that allow it (e.g. Samsung) you can also put it on the lock screen.</string>
+    <string name="done_text_empty">Paired, but the channel is still empty: use Claude Code on the PC once and the data will appear.\n\nAlerts: when Claude needs you (a permission to approve, a question…) the phone vibrates with a notification, and the widget updates at once. To stay connected Android shows a small silent notification and asks to let the app ignore battery optimisation.\n\nWidget: long-press the home screen → Widgets → Clawdmeter. On phones that allow it (e.g. Samsung) you can also put it on the lock screen.</string>
+    <string name="enable_alerts">Turn on alerts</string>
+    <string name="alerts_on">Alerts on</string>
+    <string name="alerts_toggle_on">Alerts: on</string>
+    <string name="alerts_toggle_off">Alerts: off</string>
+    <string name="live_title">Clawdmeter is listening</string>
+    <string name="live_text">Alerts when Claude needs you. You can hide this notification in the system settings.</string>
+    <string name="ch_live">Live connection (silent)</string>
+    <string name="ch_alert">Claude needs you</string>
+</resources>

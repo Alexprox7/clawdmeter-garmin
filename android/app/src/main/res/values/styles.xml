@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- pure black: on OLED screens black pixels are off -->
+    <style name="Oled" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:colorAccent">@color/orange</item>
+    </style>
+    <style name="Meter" parent="@android:style/Widget.ProgressBar.Horizontal">
+        <item name="android:progressDrawable">@drawable/meter</item>
+        <item name="android:minHeight">8dp</item>
+        <item name="android:maxHeight">8dp</item>
+        <item name="android:max">100</item>
+    </style>
+    <style name="Step">
+        <item name="android:textColor">#DDDDDD</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:lineSpacingMultiplier">1.2</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+    <style name="StepTitle">
+        <item name="android:textColor">@color/orange</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:layout_marginBottom">20dp</item>
+    </style>
+    <style name="Code">
+        <item name="android:textColor">@color/orange</item>
+        <item name="android:fontFamily">monospace</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:background">#151515</item>
+        <item name="android:padding">10dp</item>
+        <item name="android:textIsSelectable">true</item>
+        <item name="android:layout_marginBottom">16dp</item>
+    </style>
+</resources>
