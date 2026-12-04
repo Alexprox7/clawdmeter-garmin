@@ -46,6 +46,7 @@ class ClawdService extends System.ServiceDelegate {
     }
 
     function onResponse(code as Number, data as String or Null) as Void {
-        Background.exit(code == 200 && data != null ? data : null);
+        // ntfy keeps messages ~12 h: an empty answer keeps the last reading, whose age is shown
+        Background.exit(code == 200 && data != null && data.length() > 0 ? data : null);
     }
 }
